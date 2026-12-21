@@ -1,1 +1,1 @@
-src = files('src')
+src = files('main.cc')
